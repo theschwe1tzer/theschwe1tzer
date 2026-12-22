@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**theschwe1tzer/theschwe1tzer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <!-- Заголовок -->
+  <h1>🎲 theschwe1tzer</h1>
 
-Here are some ideas to get you started:
+  <!-- Иконки стека: C#, Unity, Visual Studio (и опционально Git — можешь убрать ,git если не нужно) -->
+  <p>
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=cs,visualstudio,unity" alt="." />
+    </a>
+  </p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
